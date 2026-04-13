@@ -1,0 +1,14 @@
+venv/
+Miscellaneous/
+node_modules/
+*.whl
+__pycache__/
+*.pyc
+.env
+.DS_Store
+attendance.csv
+package-lock.json
+
+
+
+
